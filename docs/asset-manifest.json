@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/Ampliworks-website/static/css/main.3adfb36f.css",
+    "main.js": "/Ampliworks-website/static/js/main.67d5f3de.js",
+    "static/media/privacyAmpliworks.pdf": "/Ampliworks-website/static/media/privacyAmpliworks.7528782dae1ec765d7f3.pdf",
+    "static/media/hero-s4.jpg": "/Ampliworks-website/static/media/hero-s4.0b9cce4b6e784a98077f.jpg",
+    "static/media/city-dusk.jpg": "/Ampliworks-website/static/media/city-dusk.129748ccb641ed155ad2.jpg",
+    "static/media/tower.jpg": "/Ampliworks-website/static/media/tower.788ed5e9a61b638b18b4.jpg",
+    "static/media/city-night.jpg": "/Ampliworks-website/static/media/city-night.3c4f2763360b4e57ed3f.jpg",
+    "static/media/workshop.jpg": "/Ampliworks-website/static/media/workshop.6f8bfa9ebafb148406d5.jpg",
+    "static/media/hero-ukg.jpg": "/Ampliworks-website/static/media/hero-ukg.b5c44949bd7680981a1e.jpg",
+    "static/media/hero-d365.jpg": "/Ampliworks-website/static/media/hero-d365.76f3731e6926fc48a179.jpg",
+    "static/media/people.jpg": "/Ampliworks-website/static/media/people.bfa700e89f5c691e8bea.jpg",
+    "static/media/hero-oracle.jpg": "/Ampliworks-website/static/media/hero-oracle.2d392557303e9ce5122a.jpg",
+    "static/media/hero-analytics.jpg": "/Ampliworks-website/static/media/hero-analytics.dad2553d74642e84353e.jpg",
+    "static/media/team-screens.jpg": "/Ampliworks-website/static/media/team-screens.a123dc2a66dc165e89fe.jpg",
+    "static/media/meeting.jpg": "/Ampliworks-website/static/media/meeting.b760ec7adc1fcd074fd4.jpg",
+    "static/media/developer.jpg": "/Ampliworks-website/static/media/developer.51c0838aeaefe07dd81c.jpg",
+    "static/media/hero-hcm.jpg": "/Ampliworks-website/static/media/hero-hcm.7233201c22692dcfccf7.jpg",
+    "static/media/analytics-desk.jpg": "/Ampliworks-website/static/media/analytics-desk.d2f3e00e29762cbe2134.jpg",
+    "static/media/boardroom.jpg": "/Ampliworks-website/static/media/boardroom.eec3c03ce198d42eb6a8.jpg",
+    "static/media/tech-night.jpg": "/Ampliworks-website/static/media/tech-night.daf280a7835ac6034f7e.jpg",
+    "static/media/handshake.jpg": "/Ampliworks-website/static/media/handshake.21896b532e0fdfae14af.jpg",
+    "static/media/ZendeskLogo.png": "/Ampliworks-website/static/media/ZendeskLogo.22d3ba9a7acd42ded993.png",
+    "static/media/gopal.jpg": "/Ampliworks-website/static/media/gopal.31ddb93fc9b44060014a.jpg",
+    "static/media/hanuman.jpg": "/Ampliworks-website/static/media/hanuman.90b142f9e76073a29322.jpg",
+    "static/media/solenis.png": "/Ampliworks-website/static/media/solenis.39cddcb0a81059758d5d.png",
+    "static/media/12_1.png": "/Ampliworks-website/static/media/12_1.295f176845550b0f255e.png",
+    "static/media/sterlite1.png": "/Ampliworks-website/static/media/sterlite1.1f36583d5f7f5e452613.png",
+    "index.html": "/Ampliworks-website/index.html",
+    "main.3adfb36f.css.map": "/Ampliworks-website/static/css/main.3adfb36f.css.map",
+    "main.67d5f3de.js.map": "/Ampliworks-website/static/js/main.67d5f3de.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3adfb36f.css",
+    "static/js/main.67d5f3de.js"
+  ]
+}
