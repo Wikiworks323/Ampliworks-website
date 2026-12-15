@@ -1,0 +1,88 @@
+.aw-services {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) 1.6fr;
+  gap: var(--space-xl) var(--space-2xl);
+}
+
+.aw-services__intro { align-self: start; position: sticky; top: 112px; }
+.aw-services__intro .aw-lede { font-size: var(--step-0); line-height: 1.7; }
+
+.aw-services__list {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aw-service {
+  padding-block: var(--space-lg) var(--space-xl);
+  border-top: 1px solid var(--on-navy-line);
+}
+.aw-service:first-child { border-top: 0; padding-top: 0; }
+
+.aw-service__title {
+  margin: 0 0 var(--space-md);
+  font: 700 clamp(1.35rem, 1.15rem + 0.8vw, 1.8rem)/1.25 var(--font-body);
+  color: var(--on-navy);
+}
+
+.aw-service__points {
+  margin: 0 0 var(--space-lg);
+  padding-left: 1.1em;
+  display: grid;
+  gap: 6px;
+  color: var(--on-navy-body);
+  line-height: 1.6;
+}
+.aw-service__points li::marker { color: var(--orange); }
+
+.aw-service__links { display: flex; flex-wrap: wrap; gap: var(--space-lg); }
+
+.aw-service__more,
+.aw-service__expert {
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid currentColor;
+}
+.aw-service__more { color: var(--orange); }
+.aw-service__expert { color: var(--on-navy); border-bottom-color: rgb(255 255 255 / 0.4); }
+.aw-service__more:hover,
+.aw-service__expert:hover { border-bottom-color: transparent; }
+
+.aw-services__more { margin-top: var(--space-2xl); }
+
+.aw-services__more-label {
+  margin: 0 0 var(--space-md);
+  font-weight: 700;
+  color: var(--on-navy-soft);
+}
+
+.aw-services__more ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aw-services__more a {
+  display: grid;
+  gap: 6px;
+  height: 100%;
+  padding: var(--space-lg);
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: var(--radius);
+  color: var(--on-navy);
+  text-decoration: none;
+  transition: background 0.2s var(--ease-out), border-color 0.2s var(--ease-out);
+}
+.aw-services__more a:hover { background: rgb(255 255 255 / 0.06); border-color: var(--orange); }
+.aw-services__more strong { font-size: var(--step-1); }
+.aw-services__more span { color: var(--on-navy-soft); line-height: 1.55; }
+
+@media (max-width: 900px) {
+  .aw-services { grid-template-columns: 1fr; }
+  .aw-services__intro { position: static; }
+}

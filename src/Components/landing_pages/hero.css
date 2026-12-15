@@ -1,0 +1,100 @@
+.aw-hero {
+  position: relative;
+  background: var(--navy);
+  color: var(--on-navy);
+}
+
+.aw-hero__pause {
+  position: absolute;
+  right: max(24px, calc((100% - 1180px) / 2));
+  bottom: 18px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgb(255 255 255 / 0.5);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--on-navy);
+  cursor: pointer;
+}
+.aw-hero__pause:hover { background: rgb(255 255 255 / 0.12); }
+
+.aw-hero .swiper-slide { background: var(--navy); }
+
+.aw-hero__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+  padding-block: clamp(32px, 4vw, 56px) clamp(72px, 8vw, 96px);
+}
+
+.aw-hero__lead {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--step-1);
+  line-height: 1.4;
+  color: var(--on-navy-soft);
+}
+
+.aw-hero__title {
+  margin: 0 0 var(--space-lg);
+  font: 700 var(--step-3)/1.05 var(--font-display);
+  color: var(--on-navy);
+  text-wrap: balance;
+}
+
+.aw-hero__body {
+  margin: 0 0 var(--space-xl);
+  max-width: 48ch;
+  font-size: var(--step-0);
+  line-height: 1.75;
+  color: var(--on-navy-body);
+}
+
+.aw-hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+
+.aw-hero__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: min(460px, 62dvh);
+  object-fit: cover;
+  border-radius: 0 64px 0 64px;
+  box-shadow: -20px 20px 0 var(--orange);
+}
+
+.aw-hero .swiper-pagination { bottom: 28px !important; }
+.aw-hero .swiper-pagination-bullet {
+  box-sizing: border-box;
+  width: 28px;
+  height: 24px;
+  padding-block: 10px;
+  border-radius: 2px;
+  background: var(--surface);
+  opacity: 0.35;
+  transition: opacity 0.2s, width 0.3s var(--ease-out);
+}
+.aw-hero .swiper-pagination-bullet-active { opacity: 1; width: 44px; background: var(--orange); }
+.aw-hero .swiper-pagination-bullet,
+.aw-hero .swiper-pagination-bullet-active { background-clip: content-box; }
+
+/* WhatsApp quick contact (site-wide) */
+.floating {
+  position: fixed;
+  right: 20px;
+  bottom: 32px;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--whatsapp);
+  color: var(--on-navy);
+  font-size: 30px;
+  box-shadow: 0 6px 16px rgb(0 0 0 / 0.2);
+}
+
+@media (max-width: 860px) {
+  .aw-hero__grid { grid-template-columns: 1fr; gap: var(--space-lg); min-height: 0; }
+  .aw-hero__img { order: -1; aspect-ratio: 16 / 9; border-radius: 0 32px 0 32px; box-shadow: -10px 10px 0 var(--orange); }
+}

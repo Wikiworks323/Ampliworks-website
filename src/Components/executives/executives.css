@@ -1,0 +1,29 @@
+.aw-leaders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  gap: var(--space-xl);
+}
+
+.aw-leader {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.aw-leader__img {
+  width: 160px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 0 32px 0 32px;
+  background: var(--surface);
+}
+
+.aw-leader__role { margin: 0; color: var(--orange-600); font-weight: 700; }
+.aw-leader__name { margin: 4px 0 var(--space-sm); font: 700 var(--step-2)/1.2 var(--font-body); color: var(--navy); }
+.aw-leader__bio { margin: 0 0 var(--space-md); line-height: 1.7; color: var(--ink); }
+
+@media (max-width: 520px) {
+  .aw-leader { grid-template-columns: 1fr; }
+}
